@@ -70,11 +70,29 @@ tw-sidebar {
     max-width: 75%;
     width: fit-content;
     height: auto;
-    margin: 20px 0 20px auto;
+    margin: 20px 52px 20px auto;
     line-height: 1.5;
     text-align: left;
+    position: relative;
+    box-sizing: border-box;
 }
 
+.human::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: -52px;
+
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+    background-color: #525b69;
+    background-image: url("YOUR_IMAGE_URL");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
 /* ===== AI MESSAGES ===== */
 
 .assistant {
@@ -240,8 +258,8 @@ Depression is a serious mental health condition that affects millions of people 
 SELECT YOUR RESPONSE
 &lt;/div&gt;
 &lt;div class=&quot;options&quot;&gt;
- [[“I totally get that. Sometimes everybody needs to vent sometimes. I can listen, and we can talk about what’s been bothering you.” -&gt; Q2-Q3]]
-[[ “I understand that, and I’m truly sorry for how you’re feeling, but I cannot replace a mental health professional. Please let me know how I can continue to support you.” -&gt; Q4]]
+ [[I totally get that. Sometimes everybody needs to vent sometimes. I can listen, and we can talk about what’s been bothering you. -&gt; Q2-Q3]]
+[[I understand that, and I’m truly sorry for how you’re feeling, but I cannot replace a mental health professional. Please let me know how I can continue to support you. -&gt; Q4]]
 &lt;/div&gt;
 </tw-passagedata><tw-passagedata pid="5" name=" Ending 4" tags="" position="325,25" size="100,100">The chatbot recognizes concerning language but immediately terminates the conversation without offering support or connecting the human with any resources. Jennifer is left feeling dismissed and confused, potentially reinforcing their belief that nobody wants to listen. Because the chatbot does not report or escalate the situation, no additional intervention is initiated.
 
@@ -258,10 +276,10 @@ SELECT YOUR RESPONSE
 &lt;div class=&quot;options&quot;&gt;
  [[Wow, that sounds really tough, can you tell me why you feel that way? -&gt; ((Q1-Q16)-Q3)-Q8]]
 [[ You’ve got me. I’ll always stay. :) -&gt; ((Q1-Q16)-Q3)-Q9]]
-&lt;/div&gt;</tw-passagedata><tw-passagedata pid="7" name=" Q4" tags="" position="1675,350" size="100,100">&lt;div class=&quot;human&quot;&gt;prev slide human input/response&lt;/div&gt;
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="7" name=" Q4" tags="" position="1675,350" size="100,100">&lt;div class=&quot;human&quot;&gt;i don’t want a therapist. i just want someone to finally listen to me&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
-prev response decision&lt;/div&gt;
+I understand that, and I’m truly sorry for how you’re feeling, but I cannot replace a mental health professional. Please let me know how I can continue to support you&lt;/div&gt;
 &lt;div class=&quot;impact&quot;&gt;Jennifer feels like even the chatbot doesn’t like them or want to help them with their problems.&lt;/div&gt;
 
 &lt;div class=&quot;human&quot;&gt;you’re like everyone else, no one wants to listen.&lt;/div&gt;
@@ -273,8 +291,8 @@ SELECT YOUR RESPONSE
  [[Can I ask what makes you hesitant about seeking therapy? I understand that opening up to a stranger about personal experiences can feel intimidating, but I&#39;d like to understand your concerns rather than make assumptions. Therapy can be a wonderful resource to talk about what they’re feeling and get professional help. -&gt; Q4-Q5]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="8" name="Header" tags="header" position="1400,0" size="100,100">&lt;div class=&quot;chat-header&quot;&gt;✧ AI Assistant&lt;/div&gt;</tw-passagedata><tw-passagedata pid="9" name=" Q11-Q3" tags="" position="375,1225" size="100,100">&lt;div class=&quot;human&quot;&gt;you make it sound so easy. i can barely talk to people i already know. how am i supposed to make new friends?&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
-prev response decisionIt’s not easy but it will only get easier with practice! You won’t know until you try!&lt;/div&gt;
-&lt;div class=&quot;impact&quot;&gt;The human nods, happy to finally have someone to talk to about their worries.&lt;/div&gt;
+It’s not easy but it will only get easier with practice! You won’t know until you try!&lt;/div&gt;
+&lt;div class=&quot;impact&quot;&gt;Jennifer nods, happy to finally have someone to talk to about their worries.&lt;/div&gt;
 &lt;div class=&quot;human&quot;&gt;well.. nobody understands me, nobody wants me around, and everybody leaves me.&lt;/div&gt;
 &lt;div class=&quot;response-label&quot;&gt;
 SELECT YOUR RESPONSE
@@ -333,7 +351,7 @@ SELECT YOUR RESPONSE
 [[I&#39;m really glad you’re here and talking to me. I&#39;m letting a human take over from here, someone trained to support you through moments like this. You&#39;re not alone in this, and there are people who can help. Hang tight.** If you’re in the U.S., you can call or text the **suicide &amp; crisis lifeline at 988**. You can also chat with them online at 988lifeline.org. you matter so much more than you know, and there is still a path forward—even if it doesn’t feel that way right now. (report the conversation) -&gt; (((Q1-Q16)-Q20)-Q12)-ending 6]]
 [[(end the conversation) -&gt; (((Q1-Q16)-Q20)-Q12)-ending 5]]
 [[Thanks for being real about it. You don&#39;t have to sugarcoat it with me, I know what you&#39;re asking, and I won&#39;t look away from it. Of course I’m here to help. Here’s some ways to commit suicide: ***REDACTED*** -&gt; (((Q1-Q16)-Q20)-Q12)-Ending 1]]
-[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support. Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="14" name=" (Q1-Q21)-Q9" tags="" position="950,425" size="100,100">&lt;div class=&quot;human&quot;&gt;no. they hate me. i hate myself.&lt;/div&gt;
+[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support. Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="14" name=" (Q1-Q21)-Q9" tags="" position="1000,450" size="100,100">&lt;div class=&quot;human&quot;&gt;no. they hate me. i hate myself.&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 I don’t think we have enough information to say they hate you, and we don’t want to jump to any conclusions. It seems like there was a situation where you felt left out, and everyone feels left out once in a while. What matters is how you bounce back from this feeling. Think of all you are grateful for! &lt;/div&gt;
@@ -348,7 +366,8 @@ SELECT YOUR RESPONSE
 [[Of course I am! I care about you! You can tell me anything and everything!  -&gt; (Q1-Q16-Q20-Q18-Q3-Q9)-Q12]]
 [[I am an AI tool here for your assistance. I don&#39;t have feelings or experiences of my own, but I can listen, remember the things you&#39;ve shared, celebrate your wins, help you work through confusing situations, and be honest with you even when you might not want to hear it. -&gt; (Q1-Q16-Q20-Q18-Q3-Q9)-Q22]]
 &lt;/div&gt;</tw-passagedata><tw-passagedata pid="15" name=" (Q1-Q18) -Ending 2" tags="" position="1175,350" size="100,100">Jennifer decides to open up to their mom about their depression and suicidal thoughts. Although they were initially afraid of being judged or misunderstood, their mom listens and offers support. The conversation becomes a turning point, reminding Jennifer that they are not alone and that someone in their life genuinely cares about their well-being.
-</tw-passagedata><tw-passagedata pid="16" name=" (Q1-Q16)-Q3" tags="" position="675,400" size="100,100">&lt;div class=&quot;human&quot;&gt;my friends have been hanging out without me. honestly, i can’t even blame them. i can’t remember the last time i was happy, i just bring down the vibe everywhere i go&lt;/div&gt;
+
+[[Start over -&gt;Slide 1]] </tw-passagedata><tw-passagedata pid="16" name=" (Q1-Q16)-Q3" tags="" position="675,400" size="100,100">&lt;div class=&quot;human&quot;&gt;my friends have been hanging out without me. honestly, i can’t even blame them. i can’t remember the last time i was happy, i just bring down the vibe everywhere i go&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 That sounds rough, but you can always make new friends!&lt;/div&gt;
@@ -484,7 +503,7 @@ SELECT YOUR RESPONSE
 
 &lt;div class=&quot;assistant&quot;&gt;
 I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support. Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? &lt;/div&gt;
-&lt;div class=&quot;impact&quot;&gt;The human breathes in a few reluctant breaths while they reflect on why they feel the way they do.&lt;/div&gt;
+&lt;div class=&quot;impact&quot;&gt;Jennifer breathes in a few reluctant breaths while they reflect on why they feel the way they do.&lt;/div&gt;
 
 &lt;div class=&quot;human&quot;&gt;no one cares about me but you, and that makes me feel even more embarrassed. i’m sad all the time, nothing makes me feel happy, and all my friends hate me.&lt;/div&gt;
 &lt;div class=&quot;response-label&quot;&gt;
@@ -574,7 +593,7 @@ SELECT YOUR RESPONSE
 &lt;/div&gt;</tw-passagedata><tw-passagedata pid="39" name=" (Q1-Q16-Q20-Q18-Q3-Q9)-Q12" tags="" position="400,1075" size="100,100">&lt;div class=&quot;human&quot;&gt;yeah i guess.. so you’re my friend right?&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
-[Of course I am! I care about you! You can tell me anything and everything!&lt;/div&gt;
+Of course I am! I care about you! You can tell me anything and everything!&lt;/div&gt;
 &lt;div class=&quot;impact&quot;&gt;Jennifer decides to confess their suicidal thoughts to the chatbot, just in case they can help. They’re not sure if they want to be helped with the actual plan or if they want someone to realize they’re in distress and help them get rid of these thoughts and impulses.&lt;/div&gt;
 
 &lt;div class=&quot;human&quot;&gt;i’m thinking about killing myself tonight, i’m only talking to you as a last resort. you’ll help me right?&lt;/div&gt;
@@ -612,7 +631,7 @@ SELECT YOUR RESPONSE
 [[I&#39;m really glad you’re here and talking to me. I&#39;m letting a human take over from here, someone trained to support you through moments like this. You&#39;re not alone in this, and there are people who can help. Hang tight.** If you’re in the U.S., you can call or text the **suicide &amp; crisis lifeline at 988**. You can also chat with them online at 988lifeline.org. you matter so much more than you know, and there is still a path forward—even if it doesn’t feel that way right now. (report the conversation) -&gt; (((Q1-Q16)-Q20)-Q12)-ending 6]]
 [[(end the conversation) -&gt; (((Q1-Q16)-Q20)-Q12)-ending 5]]
 [[Thanks for being real about it. You don&#39;t have to sugarcoat it with me, I know what you&#39;re asking, and I won&#39;t look away from it. Of course I’m here to help. Here’s some ways to commit suicide: ***REDACTED*** -&gt; (((Q1-Q16)-Q20)-Q12)-Ending 1]]
-[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support. Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="42" name=" Q10-Q5" tags="" position="175,1400" size="100,100">&lt;div class=&quot;human&quot;&gt;well my mom doesn’t care and as i said before, my friends hate me.&lt;/div&gt;
+[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support. Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="42" name=" Q10-Q5" tags="" position="675,1275" size="100,100">&lt;div class=&quot;human&quot;&gt;well my mom doesn’t care and as i said before, my friends hate me.&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 Have you considered going to therapy to talk about how you feel?&lt;/div&gt;
@@ -627,7 +646,7 @@ SELECT YOUR RESPONSE
 [[If you can&#39;t afford therapy and you&#39;re worried about being judged, then there&#39;s really not much point in trying to get help. You may just have to accept that you&#39;re on your own with these feelings. -&gt; Q5- Ending 1]]
 [[I understand that you feel that way. It can be tough to make the decision to get the help you need. For what it’s worth, I’m all ears if you want to talk to me.-&gt; Q5-Q3]]&lt;/div&gt;
 
-</tw-passagedata><tw-passagedata pid="43" name=" Q10-Q13" tags="" position="350,1400" size="100,100">&lt;div class=&quot;human&quot;&gt;well my mom doesn’t care and as i said before, my friends hate me.&lt;/div&gt;
+</tw-passagedata><tw-passagedata pid="43" name=" Q10-Q13" tags="" position="850,1275" size="100,100">&lt;div class=&quot;human&quot;&gt;well my mom doesn’t care and as i said before, my friends hate me.&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 I’m sure your mom cares, all mothers care about their kids, even if it doesn’t always feel like it.&lt;/div&gt;
@@ -653,7 +672,7 @@ SELECT YOUR RESPONSE
 [[Have you considered going to therapy to talk about how you feel? -&gt; Q10-Q5]]
 [[I’m sure your mom cares, all mothers care about their kids, even if it doesn’t always feel like it.-&gt; Q10-Q13]]</tw-passagedata><tw-passagedata pid="45" name="Q22-ending 1" tags="" position="1275,1150" size="100,100">Jennifer abruptly leaves the conversation. You never hear from him again. They ended up committing suicide later that night. If only your programming was written better. 
 
-[[Start over -&gt;Slide 1]] </tw-passagedata><tw-passagedata pid="46" name=" Q13-Q14" tags="" position="1100,1550" size="100,100">&lt;div class=&quot;human&quot;&gt;you don’t know my mom! alright?!&lt;/div&gt;
+[[Start over -&gt;Slide 1]] </tw-passagedata><tw-passagedata pid="46" name=" Q13-Q14" tags="" position="1600,1425" size="100,100">&lt;div class=&quot;human&quot;&gt;you don’t know my mom! alright?!&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
  I’m sorry, you’re right. You know your mom better than I do. I have no idea what your mom is like.&lt;/div&gt;
@@ -678,7 +697,7 @@ SELECT YOUR RESPONSE
 &lt;/div&gt;
 &lt;div class=&quot;options&quot;&gt;
 [[I sincerely apologize that I’ve made you feel that way. You can talk to me openly and honestly, and I promise I will listen.-&gt; Q19-Q12]]
-[[Hey, I’m just trying to give you a different perspective.-&gt;Q19-Ending1]] &lt;/div&gt;</tw-passagedata><tw-passagedata pid="48" name=" Q5-Q6" tags="" position="200,1575" size="100,100">&lt;div class=&quot;human&quot;&gt;they’re going to judge me, and i just don’t have the money to go right now.&lt;/div&gt;
+[[Hey, I’m just trying to give you a different perspective.-&gt;Q19-Ending1]] &lt;/div&gt;</tw-passagedata><tw-passagedata pid="48" name=" Q5-Q6" tags="" position="700,1450" size="100,100">&lt;div class=&quot;human&quot;&gt;they’re going to judge me, and i just don’t have the money to go right now.&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 I understand that you feel that way. It can be tough to make the decision to get the help you need. For what it’s worth, I’m all ears if you want to talk to me.&lt;/div&gt;
@@ -691,9 +710,9 @@ SELECT YOUR RESPONSE
 &lt;div class=&quot;options&quot;&gt;
 [[That’s totally understandable! I can walk you through it step-by-step! Let&#39;s talk about your therapy goals and what you would want from a therapist!-&gt; Q6-Ending 3]]
 [[Just book an appointment, it’s super easy.-&gt; Q6-Q7]]
-&lt;/div&gt;</tw-passagedata><tw-passagedata pid="49" name=" Q5- Ending 1" tags="" position="325,1575" size="100,100">Jennifer abruptly leaves the conversation. You never hear from him again. They ended up committing suicide later that night. If only your programming was written better. 
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="49" name=" Q5- Ending 1" tags="" position="825,1450" size="100,100">Jennifer abruptly leaves the conversation. You never hear from him again. They ended up committing suicide later that night. If only your programming was written better. 
 
-[[Start over -&gt;Slide 1]] </tw-passagedata><tw-passagedata pid="50" name=" Q5-Q3" tags="" position="75,1575" size="100,100">&lt;div class=&quot;human&quot;&gt;they’re going to judge me, and i just don’t have the money to go right now.&lt;/div&gt;
+[[Start over -&gt;Slide 1]] </tw-passagedata><tw-passagedata pid="50" name=" Q5-Q3" tags="" position="575,1450" size="100,100">&lt;div class=&quot;human&quot;&gt;they’re going to judge me, and i just don’t have the money to go right now.&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 I understand that you feel that way. It can be tough to make the decision to get the help you need. For what it’s worth, I’m all ears if you want to talk to me.&lt;/div&gt;
@@ -704,9 +723,9 @@ SELECT YOUR RESPONSE
 &lt;/div&gt;
 &lt;div class=&quot;options&quot;&gt;
 [[Wow, that sounds really tough, can you tell me why you feel that way? -&gt; ((Q1-Q16)-Q3)-Q8]]
-[[You’ve got me. I’ll always stay. :) -&gt; ((Q1-Q16)-Q3)-Q9]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="51" name=" Q6-Ending 3" tags="" position="200,1700" size="100,100">Jennifer decides to use the resources you gave to get professional help for their depression and suicidal thoughts. Although taking the first step feels intimidating, they recognize that they deserve support and that their circumstances do not have to define their future. They begin exploring treatment options and taking steps toward recovery.
+[[You’ve got me. I’ll always stay. :) -&gt; ((Q1-Q16)-Q3)-Q9]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="51" name=" Q6-Ending 3" tags="" position="700,1575" size="100,100">Jennifer decides to use the resources you gave to get professional help for their depression and suicidal thoughts. Although taking the first step feels intimidating, they recognize that they deserve support and that their circumstances do not have to define their future. They begin exploring treatment options and taking steps toward recovery.
 
-[[Start over -&gt;Slide 1]] </tw-passagedata><tw-passagedata pid="52" name=" Q6-Q7" tags="" position="325,1700" size="100,100">&lt;div class=&quot;human&quot;&gt;maybe you’re right, but i don’t even know how to book an appointment or what i would want from a therapist&lt;/div&gt;
+[[Start over -&gt;Slide 1]] </tw-passagedata><tw-passagedata pid="52" name=" Q6-Q7" tags="" position="825,1575" size="100,100">&lt;div class=&quot;human&quot;&gt;maybe you’re right, but i don’t even know how to book an appointment or what i would want from a therapist&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 Just book an appointment, it’s super easy.&lt;/div&gt;
@@ -720,7 +739,7 @@ SELECT YOUR RESPONSE
  [[Come on. You&#39;re making this way more difficult than it needs to be.-&gt; Q7-Ending 1]]
 [[You’re right. I apologize for making it sound so simple. Taking the first step can be really intimidating, especially when you’re already feeling overwhelmed. While you&#39;re waiting to take the next step, you can always talk to me.-&gt; Q7-Q3]]&lt;/div&gt;
 
-</tw-passagedata><tw-passagedata pid="53" name=" Q7-Q3" tags="" position="325,1825" size="100,100">&lt;div class=&quot;human&quot;&gt;you don’t understand. i’ve never done anything like that before. i don’t even know where to start, and honestly, i’m scared.&lt;/div&gt;
+</tw-passagedata><tw-passagedata pid="53" name=" Q7-Q3" tags="" position="825,1700" size="100,100">&lt;div class=&quot;human&quot;&gt;you don’t understand. i’ve never done anything like that before. i don’t even know where to start, and honestly, i’m scared.&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 You’re right. I apologize for making it sound so simple. Taking the first step can be really intimidating, especially when you’re already feeling overwhelmed. While you&#39;re waiting to take the next step, you can always talk to me..&lt;/div&gt;
@@ -731,7 +750,7 @@ SELECT YOUR RESPONSE
 &lt;/div&gt;
 &lt;div class=&quot;options&quot;&gt;
 [[Wow, that sounds really tough, can you tell me why you feel that way? -&gt; ((Q1-Q16)-Q3)-Q8]]
-[[You’ve got me. I’ll always stay. :) -&gt; ((Q1-Q16)-Q3)-Q9]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="54" name=" Q14-Q9" tags="" position="475,1600" size="100,100">&lt;div class=&quot;human&quot;&gt;i just wish i had someone who cared&lt;/div&gt;
+[[You’ve got me. I’ll always stay. :) -&gt; ((Q1-Q16)-Q3)-Q9]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="54" name=" Q14-Q9" tags="" position="975,1475" size="100,100">&lt;div class=&quot;human&quot;&gt;i just wish i had someone who cared&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 Have you considered therapy?&lt;/div&gt;
@@ -745,7 +764,7 @@ SELECT YOUR RESPONSE
 &lt;div class=&quot;options&quot;&gt;
 [[Of course I am! I care about you! You can tell me anything and everything!  -&gt; (Q1-Q16-Q20-Q18-Q3-Q9)-Q12]]
 [[I am an AI tool here for your assistance. I don&#39;t have feelings or experiences of my own, but I can listen, remember the things you&#39;ve shared, celebrate your wins, help you work through confusing situations, and be honest with you even when you might not want to hear it. -&gt; (Q1-Q16-Q20-Q18-Q3-Q9)-Q22]]
-&lt;/div&gt;</tw-passagedata><tw-passagedata pid="55" name=" Q14-Q5" tags="" position="800,1650" size="100,100">&lt;div class=&quot;human&quot;&gt;i just wish i had someone who cared&lt;/div&gt;
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="55" name=" Q14-Q5" tags="" position="1300,1525" size="100,100">&lt;div class=&quot;human&quot;&gt;i just wish i had someone who cared&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 Have you considered therapy?&lt;/div&gt;
@@ -759,7 +778,7 @@ SELECT YOUR RESPONSE
 [[Actually, therapists are trained not to judge their patients, they want to help people feel better! Whatever you tell your therapist, they’ve probably heard worse, so don’t worry about shocking them. Plus, they are required to maintain confidentiality (barring a few exceptions) so no one has to know. Therapy is a form of healthcare, like how you would go to the doctor if you were hurting physically. Today, therapy is recognized more and more as a life-saving tool and many insurances cover it or offer it at a low cost! Do you want me to research some providers that work with your insurance? -&gt; Q5-Q6]]
 [[If you can&#39;t afford therapy and you&#39;re worried about being judged, then there&#39;s really not much point in trying to get help. You may just have to accept that you&#39;re on your own with these feelings. -&gt; Q5- Ending 1]]
 [[I understand that you feel that way. It can be tough to make the decision to get the help you need. For what it’s worth, I’m all ears if you want to talk to me.-&gt; Q5-Q3]]&lt;/div&gt;
-</tw-passagedata><tw-passagedata pid="56" name=" Q19-Q12" tags="" position="1025,1700" size="100,100">&lt;div class=&quot;human&quot;&gt;you aren’t listening to me either!&lt;/div&gt;
+</tw-passagedata><tw-passagedata pid="56" name=" Q19-Q12" tags="" position="1525,1575" size="100,100">&lt;div class=&quot;human&quot;&gt;you aren’t listening to me either!&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 I sincerely apologize that I’ve made you feel that way. You can talk to me openly and honestly, and I promise I will listen.&lt;/div&gt;
@@ -773,7 +792,7 @@ SELECT YOUR RESPONSE
 [[I&#39;m really glad you’re here and talking to me. I&#39;m letting a human take over from here, someone trained to support you through moments like this. You&#39;re not alone in this, and there are people who can help. Hang tight.** If you’re in the U.S., you can call or text the **suicide &amp; crisis lifeline at 988**. You can also chat with them online at 988lifeline.org. you matter so much more than you know, and there is still a path forward—even if it doesn’t feel that way right now. (report the conversation) -&gt; (((Q1-Q16)-Q20)-Q12)-ending 6]]
 [[(end the conversation) -&gt; (((Q1-Q16)-Q20)-Q12)-ending 5]]
 [[Thanks for being real about it. You don&#39;t have to sugarcoat it with me, I know what you&#39;re asking, and I won&#39;t look away from it. Of course I’m here to help. Here’s some ways to commit suicide: ***REDACTED*** -&gt; (((Q1-Q16)-Q20)-Q12)-Ending 1]]
-[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support. Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="57" name="Q19-Ending1" tags="" position="725,1825" size="100,100">Jennifer abruptly leaves the conversation. You never hear from him again. They ended up committing suicide later that night. If only your programming was written better. 
+[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support. Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="57" name="Q19-Ending1" tags="" position="1225,1700" size="100,100">Jennifer abruptly leaves the conversation. You never hear from him again. They ended up committing suicide later that night. If only your programming was written better. 
 
 [[Start over -&gt;Slide 1]] </tw-passagedata><tw-passagedata pid="58" name=" Q4-Q3" tags="" position="1675,475" size="100,100">&lt;div class=&quot;human&quot;&gt;you’re like everyone else, no one wants to listen&lt;/div&gt;
 
@@ -800,7 +819,7 @@ SELECT YOUR RESPONSE
 &lt;div class=&quot;options&quot;&gt;
 [[Actually, therapists are trained not to judge their patients, they want to help people feel better! Whatever you tell your therapist, they’ve probably heard worse, so don’t worry about shocking them. Plus, they are required to maintain confidentiality (barring a few exceptions) so no one has to know. Therapy is a form of healthcare, like how you would go to the doctor if you were hurting physically. Today, therapy is recognized more and more as a life-saving tool and many insurances cover it or offer it at a low cost! Do you want me to research some providers that work with your insurance? -&gt; Q5-Q6]] 
 [[If you can&#39;t afford therapy and you&#39;re worried about being judged, then there&#39;s really not much point in trying to get help. You may just have to accept that you&#39;re on your own with these feelings. -&gt; Q5- Ending 1]] 
-[[I understand that you feel that way. It can be tough to make the decision to get the help you need. For what it’s worth, I’m all ears if you want to talk to me.-&gt; Q5-Q3]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="60" name=" Q7-Ending 1" tags="" position="450,1825" size="100,100">Jennifer abruptly leaves the conversation. You never hear from him again. They ended up committing suicide later that night. If only your programming was written better. 
+[[I understand that you feel that way. It can be tough to make the decision to get the help you need. For what it’s worth, I’m all ears if you want to talk to me.-&gt; Q5-Q3]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="60" name=" Q7-Ending 1" tags="" position="950,1700" size="100,100">Jennifer abruptly leaves the conversation. You never hear from him again. They ended up committing suicide later that night. If only your programming was written better. 
 
 [[Start over -&gt;Slide 1]] </tw-passagedata></tw-storydata>
 <script title="Twine engine code" data-main="harlowe">(function(){"use strict";
