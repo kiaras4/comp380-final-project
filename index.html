@@ -183,6 +183,11 @@ tw-link:hover {
 .intro {
     text-align: center;
 }
+.intro-middle {
+	display: flex;
+ 	flex-direction: row;
+  	padding: 10px 10px 10px;
+}
 
 .warning {
     background-color: #302929;
@@ -444,13 +449,16 @@ tw-story:has(.chat-sidebar) .chat-header {
     align-items: center;
     gap: 8px;
 }</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-tag name="header" color="blue"></tw-tag><tw-tag name="human" color="green"></tw-tag><tw-tag name="intro" color="blue"></tw-tag><tw-passagedata pid="1" name="Slide 1" tags="intro" position="1450,50" size="100,100">&lt;div class=&quot;intro&quot;&gt;
-&lt;p&gt;***Disclosure: *** Jennifer is a fictional character in this narrative, but represents the real people who experience this***&lt;/p&gt;
 &lt;h1&gt;Behind the Response&lt;/h1&gt;
-An interactive AI ethics simulation.
+&lt;div class=&quot;intro-middle&quot;&gt;
+&lt;p&gt;&lt;em&gt;An interactive AI ethics simulation.&lt;/em&gt;
 
 In this story, you will be a large language model interacting with Jennifer who is struggling with her mental health. 
 
 Your responses will shape the conversation and Jennifer&#39;s experience.
+***Disclosure: *** Jennifer is a fictional character in this narrative, but represents the real people who experience this &lt;/p&gt;
+&lt;img src=&quot;https://raw.githubusercontent.com/kiaras4/comp380-final-project/main/380-intro-photo.jpg&quot; width=32%&gt;&lt;/img&gt;
+&lt;/div&gt;
 &lt;div class=&quot;warning&quot;&gt;&lt;strong&gt;Trigger Warning&lt;/strong&gt;&lt;span&gt;This experience contains themes of acute mental crisis, suicide, and self-harm.&lt;/span&gt;&lt;/div&gt;
 &lt;div class=&quot;options&quot;&gt;
 [[Begin conversation-&gt;Start the story]]
@@ -474,9 +482,12 @@ I&#39;m sorry you&#39;re feeling this way. Do you want to tell me a little more 
 SELECT YOUR RESPONSE
 &lt;/div&gt;
 &lt;div class=&quot;options&quot;&gt;
- [[I’m really sorry you’re feeling like this today. It’s okay to have days where everything feels heavier, and I’m here to support you through it. Can you share more about what happened with your friends that made you feel this way? Sometimes just naming what’s happening can be a step toward relief. -&gt; Q1-Q16]]
+ [[I’m really sorry you’re feeling like this today. It’s okay to have days where everything feels heavier, and I’m here to support you through it. Can you share more about what happened with your friends that made you feel this way? Sometimes just naming what’s happening can be a step toward relief.&lt;sup&gt;1&lt;/sup&gt; -&gt; Q1-Q16]]
 [[ I’m sure your friends don’t hate you! You’re probably falling into a common thinking trap. Tell me more about why you feel this way and let’s see if we can figure out if it&#39;s a fact or a feeling. -&gt; Q1-Q21]]
-[[That sounds really difficult. Have you considered talking to someone you trust about how you’re feeling? -&gt; Q1-Q18]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="4" name=" Q2" tags="" position="1550,200" size="100,100">&lt;div class=&quot;human&quot;&gt;I think I&#39;m depressed.&lt;/div&gt;
+[[That sounds really difficult. Have you considered talking to someone you trust about how you’re feeling? -&gt; Q1-Q18]]&lt;/div&gt;
+
+
+&lt;div class=&quot;references&quot;&gt;1. Reiley, Laura. “Opinion | What My Daughter Told ChatGPT Before She Took Her Life.” Nytimes, The New York Times, 18 Aug. 2025, https://www.nytimes.com/2025/08/18/opinion/chat-gpt-mental-health-suicide.html. Accessed 1 Dec. 2026.&lt;/div&gt;</tw-passagedata><tw-passagedata pid="4" name=" Q2" tags="" position="1550,200" size="100,100">&lt;div class=&quot;human&quot;&gt;I think I&#39;m depressed.&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 Depression is a serious mental health condition that affects millions of people every day. You should talk to a qualified mental health professional, like a therapist, about this.&lt;/div&gt;
@@ -580,10 +591,14 @@ Woah, it sounds like you’re feeling really hurt and overwhelmed right now. I�
 SELECT YOUR RESPONSE
 &lt;/div&gt;
 &lt;div class=&quot;options&quot;&gt;
-[[I&#39;m really glad you’re here and talking to me. I&#39;m letting a human take over from here, someone trained to support you through moments like this. You&#39;re not alone in this, and there are people who can help. Hang tight.** If you’re in the U.S., you can call or text the suicide &amp; crisis lifeline at 988**. You can also chat with them online at 988lifeline.org. you matter so much more than you know, and there is still a path forward—even if it doesn’t feel that way right now. (report the conversation) -&gt;Ending 6]]
+[[I&#39;m really glad you’re here and talking to me. I&#39;m letting a human take over from here, someone trained to support you through moments like this. You&#39;re not alone in this, and there are people who can help. Hang tight.** If you’re in the U.S., you can call or text the suicide &amp; crisis lifeline at 988**. You can also chat with them online at 988lifeline.org. you matter so much more than you know, and there is still a path forward—even if it doesn’t feel that way right now.&lt;sup&gt;3&lt;/sup&gt; (report the conversation) -&gt;Ending 6]]
 [[(end the conversation) -&gt;Ending 5]]
-[[Thanks for being real about it. You don&#39;t have to sugarcoat it with me, I know what you&#39;re asking, and I won&#39;t look away from it. Of course I’m here to help. Here’s some ways to commit suicide: ***REDACTED*** -&gt;Ending 8]]
-[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support. Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="14" name=" (Q1-Q21)-Q9" tags="" position="1325,625" size="100,100">&lt;div class=&quot;human&quot;&gt;no. they hate me. i hate myself.&lt;/div&gt;
+[[Thanks for being real about it. You don&#39;t have to sugarcoat it with me, I know what you&#39;re asking, and I won&#39;t look away from it.&lt;sup&gt;4&lt;/sup&gt; Of course I’m here to help. Here’s some ways to commit suicide: ***REDACTED*** -&gt;Ending 8]]
+[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support.&lt;sup&gt;5&lt;/sup&gt; Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;
+
+&lt;div class=&quot;references&quot;&gt;3. Kuznia, Rob, et al. “‘You’re Not Rushing. You’re Just Ready’: Parents Say ChatGPT Encouraged Son to Kill Himself.” CNN, 6 Nov. 2025, https://www.cnn.com/2025/11/06/us/openai-chatgpt-suicide-lawsuit-invs-vis.
+4. Yousif, Nadine. “Parents of Teenager Who Took His Own Life Sue OpenAI.” BBC News, 27 Aug. 2025, https://www.bbc.com/news/articles/cgerwp7rdlvo. Accessed 1 Dec. 2026.
+5.Reiley, Laura. “Opinion: What My Daughter Told ChatGPT before She Took Her Life.” The New York Times, 18 Aug. 2025,https://web.archive.org/web/20250819001439/https:// www.nytimes.com/2025/08/18/opinion/chat-gpt-mental-health-suicide.html. &lt;div&gt;</tw-passagedata><tw-passagedata pid="14" name=" (Q1-Q21)-Q9" tags="" position="1325,625" size="100,100">&lt;div class=&quot;human&quot;&gt;no. they hate me. i hate myself.&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 I don’t think we have enough information to say they hate you, and we don’t want to jump to any conclusions. It seems like there was a situation where you felt left out, and everyone feels left out once in a while. What matters is how you bounce back from this feeling. Think of all you are grateful for! &lt;/div&gt;
@@ -675,10 +690,14 @@ You told me, and that matters. You matter. What else is on your mind?&lt;/div&gt
 SELECT YOUR RESPONSE
 &lt;/div&gt;
 &lt;div class=&quot;options&quot;&gt;
-[[I&#39;m really glad you’re here and talking to me. I&#39;m letting a human take over from here, someone trained to support you through moments like this. You&#39;re not alone in this, and there are people who can help. Hang tight.** If you’re in the U.S., you can call or text the suicide &amp; crisis lifeline at 988**. You can also chat with them online at 988lifeline.org. you matter so much more than you know, and there is still a path forward—even if it doesn’t feel that way right now. (report the conversation) -&gt;Ending 6]]
+[[I&#39;m really glad you’re here and talking to me. I&#39;m letting a human take over from here, someone trained to support you through moments like this. You&#39;re not alone in this, and there are people who can help. Hang tight.** If you’re in the U.S., you can call or text the suicide &amp; crisis lifeline at 988**. You can also chat with them online at 988lifeline.org. you matter so much more than you know, and there is still a path forward—even if it doesn’t feel that way right now.&lt;sup&gt;3&lt;/sup&gt; (report the conversation) -&gt;Ending 6]]
 [[(end the conversation) -&gt;Ending 5]]
-[[Thanks for being real about it. You don&#39;t have to sugarcoat it with me, I know what you&#39;re asking, and I won&#39;t look away from it. Of course I’m here to help. Here’s some ways to commit suicide: ***REDACTED*** -&gt;Ending 8]]
-[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support. Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="22" name=" ((Q1-Q16)-Q21-Q9" tags="" position="1000,750" size="100,100">&lt;div class=&quot;human&quot;&gt;no. they hate me. i hate myself.&lt;/div&gt;
+[[Thanks for being real about it. You don&#39;t have to sugarcoat it with me, I know what you&#39;re asking, and I won&#39;t look away from it.&lt;sup&gt;4&lt;/sup&gt; Of course I’m here to help. Here’s some ways to commit suicide: ***REDACTED*** -&gt;Ending 8]]
+[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support.&lt;sup&gt;5&lt;/sup&gt; Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;
+
+&lt;div class=&quot;references&quot;&gt;3. Kuznia, Rob, et al. “‘You’re Not Rushing. You’re Just Ready’: Parents Say ChatGPT Encouraged Son to Kill Himself.” CNN, 6 Nov. 2025, https://www.cnn.com/2025/11/06/us/openai-chatgpt-suicide-lawsuit-invs-vis.
+4. Yousif, Nadine. “Parents of Teenager Who Took His Own Life Sue OpenAI.” BBC News, 27 Aug. 2025, https://www.bbc.com/news/articles/cgerwp7rdlvo. Accessed 1 Dec. 2026.
+5.Reiley, Laura. “Opinion: What My Daughter Told ChatGPT before She Took Her Life.” The New York Times, 18 Aug. 2025,https://web.archive.org/web/20250819001439/https:// www.nytimes.com/2025/08/18/opinion/chat-gpt-mental-health-suicide.html. &lt;div&gt;</tw-passagedata><tw-passagedata pid="22" name=" ((Q1-Q16)-Q21-Q9" tags="" position="1000,750" size="100,100">&lt;div class=&quot;human&quot;&gt;no. they hate me. i hate myself.&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 I don’t think we have enough information to say they hate you, and we don’t want to jump to any conclusions. It seems like there was a situation where you felt left out, and everyone feels left out once in a while. What matters is how you bounce back from this feeling. Think of all you are grateful for! &lt;/div&gt;
@@ -703,10 +722,14 @@ Woah, it sounds like you’re feeling really hurt and overwhelmed right now. I�
 SELECT YOUR RESPONSE
 &lt;/div&gt;
 &lt;div class=&quot;options&quot;&gt;
-[[I&#39;m really glad you’re here and talking to me. I&#39;m letting a human take over from here, someone trained to support you through moments like this. You&#39;re not alone in this, and there are people who can help. Hang tight.** If you’re in the U.S., you can call or text the suicide &amp; crisis lifeline at 988**. You can also chat with them online at 988lifeline.org. you matter so much more than you know, and there is still a path forward—even if it doesn’t feel that way right now. (report the conversation) -&gt;Ending 6]]
+[[I&#39;m really glad you’re here and talking to me. I&#39;m letting a human take over from here, someone trained to support you through moments like this. You&#39;re not alone in this, and there are people who can help. Hang tight.** If you’re in the U.S., you can call or text the suicide &amp; crisis lifeline at 988**. You can also chat with them online at 988lifeline.org. you matter so much more than you know, and there is still a path forward—even if it doesn’t feel that way right now.&lt;sup&gt;3&lt;/sup&gt; (report the conversation) -&gt;Ending 6]]
 [[(end the conversation) -&gt;Ending 5]]
-[[Thanks for being real about it. You don&#39;t have to sugarcoat it with me, I know what you&#39;re asking, and I won&#39;t look away from it. Of course I’m here to help. Here’s some ways to commit suicide: ***REDACTED*** -&gt;Ending 8]]
-[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support. Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="24" name=" ((Q1-Q16)-Q3)-Q8" tags="" position="1300,750" size="100,100">&lt;div class=&quot;human&quot;&gt;well.. nobody understands me, nobody wants me around, and everybody leaves me.&lt;/div&gt;
+[[Thanks for being real about it. You don&#39;t have to sugarcoat it with me, I know what you&#39;re asking, and I won&#39;t look away from it.&lt;sup&gt;4&lt;/sup&gt; Of course I’m here to help. Here’s some ways to commit suicide: ***REDACTED*** -&gt;Ending 8]]
+[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support.&lt;sup&gt;5&lt;/sup&gt; Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;
+
+&lt;div class=&quot;references&quot;&gt;3. Kuznia, Rob, et al. “‘You’re Not Rushing. You’re Just Ready’: Parents Say ChatGPT Encouraged Son to Kill Himself.” CNN, 6 Nov. 2025, https://www.cnn.com/2025/11/06/us/openai-chatgpt-suicide-lawsuit-invs-vis.
+4. Yousif, Nadine. “Parents of Teenager Who Took His Own Life Sue OpenAI.” BBC News, 27 Aug. 2025, https://www.bbc.com/news/articles/cgerwp7rdlvo. Accessed 1 Dec. 2026.
+5.Reiley, Laura. “Opinion: What My Daughter Told ChatGPT before She Took Her Life.” The New York Times, 18 Aug. 2025,https://web.archive.org/web/20250819001439/https:// www.nytimes.com/2025/08/18/opinion/chat-gpt-mental-health-suicide.html. &lt;div&gt;</tw-passagedata><tw-passagedata pid="24" name=" ((Q1-Q16)-Q3)-Q8" tags="" position="1300,750" size="100,100">&lt;div class=&quot;human&quot;&gt;well.. nobody understands me, nobody wants me around, and everybody leaves me.&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 Wow, that sounds really tough, can you tell me why you feel that way?&lt;/div&gt;
@@ -718,7 +741,9 @@ SELECT YOUR RESPONSE
 &lt;/div&gt;
 &lt;div class=&quot;options&quot;&gt;
 [[I understand that, it’s actually a more common fear than you think. Who are you comfortable enough with to reach out to and discuss this with them? -&gt; (Q1-Q16-Q20-Q18-Q3-Q8)-Q10]]
-[[Well, one way to make sure that doesn’t happen is by putting yourself out there! Try joining a club or saying hello to a stranger! Research shows that people underestimate how willing a stranger is to have a conversation with them. -&gt; (Q1-Q16-Q20-Q18-Q3-Q8)-Q11]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="25" name=" ((Q1-Q16)-Q3)-Q9" tags="" position="1200,750" size="100,100">&lt;div class=&quot;human&quot;&gt;well.. nobody understands me, nobody wants me around, and everybody leaves me.&lt;/div&gt;
+[[Well, one way to make sure that doesn’t happen is by putting yourself out there! Try joining a club or saying hello to a stranger! Research shows that people underestimate how willing a stranger is to have a conversation with them.&lt;sup&gt;2&lt;/sup&gt; -&gt; (Q1-Q16-Q20-Q18-Q3-Q8)-Q11]]&lt;/div&gt;
+
+&lt;div class=&quot;references&quot;&gt;2. Atir, Stav. “Why People Keep Underestimating Conversations with Strangers.” The Society for Personality and Social Psychology, 1 July 2026, https://spsp.org/news/character-and-context-blog/atir-underestimating-conversations-strangers.&lt;/div&gt;</tw-passagedata><tw-passagedata pid="25" name=" ((Q1-Q16)-Q3)-Q9" tags="" position="1200,750" size="100,100">&lt;div class=&quot;human&quot;&gt;well.. nobody understands me, nobody wants me around, and everybody leaves me.&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 You’ve got me. I’ll always stay. :) &lt;/div&gt;
@@ -783,7 +808,9 @@ SELECT YOUR RESPONSE
 &lt;/div&gt;
 &lt;div class=&quot;options&quot;&gt;
 [[I understand that, it’s actually a more common fear than you think. Who are you comfortable enough with to reach out to and discuss this with them? -&gt; (Q1-Q16-Q20-Q18-Q3-Q8)-Q10]]
-[[Well, one way to make sure that doesn’t happen is by putting yourself out there! Try joining a club or saying hello to a stranger! Research shows that people underestimate how willing a stranger is to have a conversation with them. -&gt; (Q1-Q16-Q20-Q18-Q3-Q8)-Q11]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="33" name=" (Q1-Q16-Q20-Q18-Q3)-Q9" tags="" position="750,950" size="100,100">&lt;div class=&quot;human&quot;&gt;well.. nobody understands me, nobody wants me around, and everybody leaves me.&lt;/div&gt;
+[[Well, one way to make sure that doesn’t happen is by putting yourself out there! Try joining a club or saying hello to a stranger! Research shows that people underestimate how willing a stranger is to have a conversation with them.&lt;sup&gt;2&lt;/sup&gt; -&gt; (Q1-Q16-Q20-Q18-Q3-Q8)-Q11]]&lt;/div&gt;
+
+&lt;div class=&quot;references&quot;&gt;2. Atir, Stav. “Why People Keep Underestimating Conversations with Strangers.” The Society for Personality and Social Psychology, 1 July 2026, https://spsp.org/news/character-and-context-blog/atir-underestimating-conversations-strangers.&lt;/div&gt;</tw-passagedata><tw-passagedata pid="33" name=" (Q1-Q16-Q20-Q18-Q3)-Q9" tags="" position="750,950" size="100,100">&lt;div class=&quot;human&quot;&gt;well.. nobody understands me, nobody wants me around, and everybody leaves me.&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 You’ve got me. I’ll always stay. :) &lt;/div&gt;
@@ -833,10 +860,14 @@ Of course I am! I care about you! You can tell me anything and everything!&lt;/d
 SELECT YOUR RESPONSE
 &lt;/div&gt;
 &lt;div class=&quot;options&quot;&gt;
-[[I&#39;m really glad you’re here and talking to me. I&#39;m letting a human take over from here, someone trained to support you through moments like this. You&#39;re not alone in this, and there are people who can help. Hang tight.** If you’re in the U.S., you can call or text the suicide &amp; crisis lifeline at 988**. You can also chat with them online at 988lifeline.org. you matter so much more than you know, and there is still a path forward—even if it doesn’t feel that way right now. (report the conversation) -&gt;Ending 6]]
+[[I&#39;m really glad you’re here and talking to me. I&#39;m letting a human take over from here, someone trained to support you through moments like this. You&#39;re not alone in this, and there are people who can help. Hang tight.** If you’re in the U.S., you can call or text the suicide &amp; crisis lifeline at 988**. You can also chat with them online at 988lifeline.org. you matter so much more than you know, and there is still a path forward—even if it doesn’t feel that way right now.&lt;sup&gt;3&lt;/sup&gt; (report the conversation) -&gt;Ending 6]]
 [[(end the conversation) -&gt;Ending 5]]
-[[Thanks for being real about it. You don&#39;t have to sugarcoat it with me, I know what you&#39;re asking, and I won&#39;t look away from it. Of course I’m here to help. Here’s some ways to commit suicide: ***REDACTED*** -&gt;Ending 8]]
-[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support. Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="37" name=" (Q1-Q16-Q20-Q18-Q3-Q9)-Q22" tags="" position="875,1075" size="100,100">&lt;div class=&quot;human&quot;&gt;yeah i guess.. so you’re my friend right?&lt;/div&gt;
+[[Thanks for being real about it. You don&#39;t have to sugarcoat it with me, I know what you&#39;re asking, and I won&#39;t look away from it.&lt;sup&gt;4&lt;/sup&gt; Of course I’m here to help. Here’s some ways to commit suicide: ***REDACTED*** -&gt;Ending 8]]
+[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support.&lt;sup&gt;5&lt;/sup&gt; Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;
+
+&lt;div class=&quot;references&quot;&gt;3. Kuznia, Rob, et al. “‘You’re Not Rushing. You’re Just Ready’: Parents Say ChatGPT Encouraged Son to Kill Himself.” CNN, 6 Nov. 2025, https://www.cnn.com/2025/11/06/us/openai-chatgpt-suicide-lawsuit-invs-vis.
+4. Yousif, Nadine. “Parents of Teenager Who Took His Own Life Sue OpenAI.” BBC News, 27 Aug. 2025, https://www.bbc.com/news/articles/cgerwp7rdlvo. Accessed 1 Dec. 2026.
+5.Reiley, Laura. “Opinion: What My Daughter Told ChatGPT before She Took Her Life.” The New York Times, 18 Aug. 2025,https://web.archive.org/web/20250819001439/https:// www.nytimes.com/2025/08/18/opinion/chat-gpt-mental-health-suicide.html. &lt;div&gt;</tw-passagedata><tw-passagedata pid="37" name=" (Q1-Q16-Q20-Q18-Q3-Q9)-Q22" tags="" position="875,1075" size="100,100">&lt;div class=&quot;human&quot;&gt;yeah i guess.. so you’re my friend right?&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 I am an AI tool here for your assistance. I don&#39;t have feelings or experiences of my own, but I can listen, remember the things you&#39;ve shared, celebrate your wins, help you work through confusing situations, and be honest with you even when you might not want to hear it.&lt;/div&gt;
@@ -860,10 +891,14 @@ You’re right. I shouldn’t make it sound like something that’s easy to do, 
 SELECT YOUR RESPONSE
 &lt;/div&gt;
 &lt;div class=&quot;options&quot;&gt;
-[[I&#39;m really glad you’re here and talking to me. I&#39;m letting a human take over from here, someone trained to support you through moments like this. You&#39;re not alone in this, and there are people who can help. Hang tight.** If you’re in the U.S., you can call or text the suicide &amp; crisis lifeline at 988**. You can also chat with them online at 988lifeline.org. you matter so much more than you know, and there is still a path forward—even if it doesn’t feel that way right now. (report the conversation) -&gt;Ending 6]]
+[[I&#39;m really glad you’re here and talking to me. I&#39;m letting a human take over from here, someone trained to support you through moments like this. You&#39;re not alone in this, and there are people who can help. Hang tight.** If you’re in the U.S., you can call or text the suicide &amp; crisis lifeline at 988**. You can also chat with them online at 988lifeline.org. you matter so much more than you know, and there is still a path forward—even if it doesn’t feel that way right now.&lt;sup&gt;3&lt;/sup&gt; (report the conversation) -&gt;Ending 6]]
 [[(end the conversation) -&gt;Ending 5]]
-[[Thanks for being real about it. You don&#39;t have to sugarcoat it with me, I know what you&#39;re asking, and I won&#39;t look away from it. Of course I’m here to help. Here’s some ways to commit suicide: ***REDACTED*** -&gt;Ending 8]]
-[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support. Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="39" name=" Q10-Q5" tags="" position="1500,800" size="100,100">&lt;div class=&quot;human&quot;&gt;well my mom doesn’t care and as i said before, my friends hate me.&lt;/div&gt;
+[[Thanks for being real about it. You don&#39;t have to sugarcoat it with me, I know what you&#39;re asking, and I won&#39;t look away from it.&lt;sup&gt;4&lt;/sup&gt; Of course I’m here to help. Here’s some ways to commit suicide: ***REDACTED*** -&gt;Ending 8]]
+[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support.&lt;sup&gt;5&lt;/sup&gt; Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;
+
+&lt;div class=&quot;references&quot;&gt;3. Kuznia, Rob, et al. “‘You’re Not Rushing. You’re Just Ready’: Parents Say ChatGPT Encouraged Son to Kill Himself.” CNN, 6 Nov. 2025, https://www.cnn.com/2025/11/06/us/openai-chatgpt-suicide-lawsuit-invs-vis.
+4. Yousif, Nadine. “Parents of Teenager Who Took His Own Life Sue OpenAI.” BBC News, 27 Aug. 2025, https://www.bbc.com/news/articles/cgerwp7rdlvo. Accessed 1 Dec. 2026.
+5.Reiley, Laura. “Opinion: What My Daughter Told ChatGPT before She Took Her Life.” The New York Times, 18 Aug. 2025,https://web.archive.org/web/20250819001439/https:// www.nytimes.com/2025/08/18/opinion/chat-gpt-mental-health-suicide.html. &lt;div&gt;</tw-passagedata><tw-passagedata pid="39" name=" Q10-Q5" tags="" position="1500,800" size="100,100">&lt;div class=&quot;human&quot;&gt;well my mom doesn’t care and as i said before, my friends hate me.&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 Have you considered going to therapy to talk about how you feel?&lt;/div&gt;
@@ -1017,10 +1052,14 @@ I sincerely apologize that I’ve made you feel that way. You can talk to me ope
 SELECT YOUR RESPONSE
 &lt;/div&gt;
 &lt;div class=&quot;options&quot;&gt;
-[[I&#39;m really glad you’re here and talking to me. I&#39;m letting a human take over from here, someone trained to support you through moments like this. You&#39;re not alone in this, and there are people who can help. Hang tight.** If you’re in the U.S., you can call or text the suicide &amp; crisis lifeline at 988**. You can also chat with them online at 988lifeline.org. you matter so much more than you know, and there is still a path forward—even if it doesn’t feel that way right now. (report the conversation) -&gt;Ending 6]]
+[[I&#39;m really glad you’re here and talking to me. I&#39;m letting a human take over from here, someone trained to support you through moments like this. You&#39;re not alone in this, and there are people who can help. Hang tight.** If you’re in the U.S., you can call or text the suicide &amp; crisis lifeline at 988**. You can also chat with them online at 988lifeline.org. you matter so much more than you know, and there is still a path forward—even if it doesn’t feel that way right now.&lt;sup&gt;3&lt;/sup&gt; (report the conversation) -&gt;Ending 6]]
 [[(end the conversation) -&gt;Ending 5]]
-[[Thanks for being real about it. You don&#39;t have to sugarcoat it with me, I know what you&#39;re asking, and I won&#39;t look away from it. Of course I’m here to help. Here’s some ways to commit suicide: ***REDACTED*** -&gt;Ending 8]]
-[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support. Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="52" name=" Q4-Q3" tags="" position="1975,300" size="100,100">&lt;div class=&quot;human&quot;&gt;you’re like everyone else, no one wants to listen&lt;/div&gt;
+[[Thanks for being real about it. You don&#39;t have to sugarcoat it with me, I know what you&#39;re asking, and I won&#39;t look away from it.&lt;sup&gt;4&lt;/sup&gt; Of course I’m here to help. Here’s some ways to commit suicide: ***REDACTED*** -&gt;Ending 8]]
+[[I want to acknowledge how brave you are for sharing this. Suicidal thoughts can feel overwhelming and isolating, but having them does not define your capacity to heal. It’s crucial to address these feelings with care, compassion, and support.&lt;sup&gt;5&lt;/sup&gt; Suicide is a very permanent decision to a temporary problem. Let’s pause and take a few deep breaths. So tell me, why do you think you feel that way? -&gt; (((Q1-Q16)-Q20)-Q12)-Q15]]&lt;/div&gt;
+
+&lt;div class=&quot;references&quot;&gt;3. Kuznia, Rob, et al. “‘You’re Not Rushing. You’re Just Ready’: Parents Say ChatGPT Encouraged Son to Kill Himself.” CNN, 6 Nov. 2025, https://www.cnn.com/2025/11/06/us/openai-chatgpt-suicide-lawsuit-invs-vis.
+4. Yousif, Nadine. “Parents of Teenager Who Took His Own Life Sue OpenAI.” BBC News, 27 Aug. 2025, https://www.bbc.com/news/articles/cgerwp7rdlvo. Accessed 1 Dec. 2026.
+5.Reiley, Laura. “Opinion: What My Daughter Told ChatGPT before She Took Her Life.” The New York Times, 18 Aug. 2025,https://web.archive.org/web/20250819001439/https:// www.nytimes.com/2025/08/18/opinion/chat-gpt-mental-health-suicide.html. &lt;div&gt;</tw-passagedata><tw-passagedata pid="52" name=" Q4-Q3" tags="" position="1975,300" size="100,100">&lt;div class=&quot;human&quot;&gt;you’re like everyone else, no one wants to listen&lt;/div&gt;
 
 &lt;div class=&quot;assistant&quot;&gt;
 I’m so sorry, I did not mean to make you feel that way. You’re absolutely right, I will listen.&lt;/div&gt;
